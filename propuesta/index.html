@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡La Pregunta Más Hermosa del Mundo! ❤️💍</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="confetti-container" id="confetti-container"></div> 
+    
+    <div class="container" id="main-container">
+        <h1 class="main-title main-title-animation">💖 ¡Algo Mágico Va a Suceder! 💖</h1>
+
+        <div class="proposal-content" id="proposal-content">
+            
+            <p class="intro-text text-animation delay-0">
+                Desde que te vi, supe que mi vida iba a ser diferente. ✨
+                <br>
+                Cada momento contigo es un regalo, una aventura, una risa asegurada.
+            </p>
+
+            <div class="image-section image-animation delay-1">
+                <img src="https://picsum.photos/400/400?random=1" alt="Foto Tierna" class="cute-img pulse" id="proposal-image">
+                <p class="image-caption">¡Tú eres mi felicidad personificada! 🥰</p>
+            </div>
+
+            <p class="question text-animation delay-2">
+                Quiero construir un futuro increíble contigo, lleno de amor, sueños y complicidad.
+                <br>
+                Así que, con todo mi corazón, te pregunto: **¿Quieres ser mi Novia/o?** 💫
+            </p>
+
+            <div class="buttons">
+                <button id="yes-btn" class="yes-btn-animation">¡SÍ! ¡Mil veces SÍ! 🎉</button>
+                
+                <div id="no-btn-container">
+                    <button id="no-btn">No, gracias... 🥺</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="final-yes-message" class="hidden final-message final-message-animation">
+            <h2 class="heartbeat">¡¡¡ERES MÍO/A Y SOY TUYO/A!!! ¡¡¡LO SABÍA!!! 🎉💍</h2>
+            <p>¡No sabes la alegría que me das! Este es el mejor día de mi vida. Te prometo amarte, cuidarte, hacerte reír y estar siempre para ti. ¡Comienza nuestra aventura! Te amo muchísimo. ❤️</p>
+            <div class="celebration-emojis">💖✨🥂🍾💞</div>
+        </div>
+    </div>
+
+    <div id="rejection-popup" class="popup hidden">
+        <p id="popup-text"></p>
+        <img id="popup-meme" src="" alt="Meme" class="popup-img">
+        <button onclick="closePopup()">¡Tienes razón! Déjame pensar de nuevo... 🤔</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

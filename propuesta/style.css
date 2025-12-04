@@ -1,0 +1,202 @@
+/* --- Variables --- */
+:root {
+    --primary-color: #ff69b4;
+    --secondary-color: #4b0082;
+    --bg-light: #fff0f5;
+    --yes-color: #4CAF50;
+    --no-color: #ffccd5;
+}
+
+/* --- General --- */
+body {
+    background: linear-gradient(135deg, var(--bg-light) 0%, #a8e0f9 100%); 
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    color: var(--secondary-color);
+    overflow: hidden; 
+    position: relative; 
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 35px; 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); 
+    max-width: 95%;
+    width: 700px;
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55); 
+    position: relative; 
+    z-index: 10; 
+}
+
+/* --- Textos --- */
+.main-title {
+    font-family: 'Great Vibes', cursive;
+    color: var(--primary-color);
+    font-size: 2.8em;
+    margin-bottom: 25px;
+}
+
+.intro-text, .question {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: #5b2c6f; 
+}
+
+.question {
+    font-size: 1.6em; 
+    margin: 30px 0;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* --- Imagen principal --- */
+.image-section {
+    margin: 20px 0;
+}
+
+.cute-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 8px solid var(--primary-color); 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Botones --- */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative; 
+    padding: 20px 0;
+    min-height: 220px;
+    gap: 15px;
+}
+
+button {
+    padding: 15px 30px; 
+    font-size: 1.2em;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer;
+    transition: 0.3s;
+    width: 90%;
+    max-width: 300px;
+}
+
+#yes-btn {
+    background-color: var(--yes-color);
+    color: white;
+}
+
+#no-btn-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 300px;
+    height: 60px;
+}
+
+#no-btn {
+    background-color: var(--no-color); 
+    color: #c62828;
+    width: 100%;
+}
+
+/* --- Final mensaje --- */
+.final-message {
+    margin-top: 30px;
+    padding: 30px;
+    background-color: var(--bg-light); 
+    border: 3px solid var(--yes-color); 
+    border-radius: 20px;
+    color: #2e7d32;
+    box-shadow: 0 10px 30px rgba(76, 175, 80, 0.3);
+}
+
+.final-message h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #388e3c;
+    font-size: 2.5em;
+}
+
+/* --- Popup --- */
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.1);
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 50px rgba(255, 105, 180, 0.9);
+    z-index: 2000;
+    animation: popupIn 0.4s forwards;
+    width: 90%; 
+    max-width: 350px;
+    border: 5px solid var(--primary-color);
+}
+
+.popup-img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* --- Confetti --- */
+.confetti-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.confetti {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color);
+    animation: fall linear forwards;
+    opacity: 0;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-10px) rotateZ(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotateZ(720deg); opacity: 0.7; }
+}
+
+/* --- Animaciones --- */
+.main-title-animation { animation: slideInUp 0.8s ease-out forwards; }
+.text-animation { animation: slideInUp 0.8s ease-out forwards; opacity: 0; }
+.image-animation { animation: slideInUp 0.8s ease-out forwards; opacity: 0; }
+
+@keyframes slideInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popupIn {
+    to { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* --- Mejoras móviles --- */
+@media (max-width: 480px) {
+    .main-title { font-size: 2.3em; }
+    .cute-img { width: 150px; height: 150px; }
+    .question, .intro-text { font-size: 1em; }
+    .popup { padding: 18px; max-width: 300px; }
+    .popup-img { max-height: 120px; }
+}
